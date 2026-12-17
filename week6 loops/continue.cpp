@@ -1,3 +1,4 @@
+// write a program that counts 1 to 10 but excludes 5
 #include<stdio.h>
 int main()
 {

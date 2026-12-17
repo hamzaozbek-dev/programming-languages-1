@@ -3,13 +3,12 @@
 int main()
 {
 	int i;
-	printf("Enter an integer value (for exit enter -1): ");
-	scanf("%d", &i);
 	do
 	{
+		printf("Enter an integer value (for exit enter 0):\n");
 		scanf("%d", &i);
-	} while(i != -1);
-	printf("i = -1");
+	} while(i != 0);
+	printf("\n\t---EXIT---\n");
 	
 	return 0;
 }

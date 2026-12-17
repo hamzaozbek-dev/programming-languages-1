@@ -1,6 +1,6 @@
 #include <stdio.h>
 int main(){
-	printf("%d\n", printf("%s", "Hello World!"));		//önce içteki fonksiyon çalýþýr ekrana Hello World! yazar, karakter sayýsýný int olarak geri döndürür
+	printf("%d\n", printf("%s", "Hello World! "));		//önce içteki fonksiyon çalýþýr ekrana Hello World! yazar, karakter sayýsýný int olarak geri döndürür
 														//sonra dýþtaki fonksiyon printf("%d", 12); olarak çalýþýr ve 12 yazar.
 	printf("%10s", "Hello");
 	

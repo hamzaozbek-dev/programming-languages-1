@@ -2,8 +2,8 @@
 
 int main()
 {
-	int i;
-	for(i = 3; i > 0; i--)	// (initialization; condition; increment/decrement)		There must be two ";"
+	
+	for(int i = 3; i > 0; i--)	// (initialization; condition; increment/decrement)		There must be two ";"
 	{
 		printf("i:%d\n", i);
 	}
